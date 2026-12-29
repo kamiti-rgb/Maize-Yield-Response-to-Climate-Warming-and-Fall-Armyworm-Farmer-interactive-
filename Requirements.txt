@@ -1,5 +1,5 @@
-Pandas
-Numpy
-Streamlit
-Scipy
-Matplotlib.pyplot
+pandas
+numpy
+streamlit
+scipy
+matplotlib.pyplot
