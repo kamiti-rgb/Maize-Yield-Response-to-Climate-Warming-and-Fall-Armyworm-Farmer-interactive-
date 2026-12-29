@@ -18,7 +18,7 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
+import  matplotlib.pyplot as plt
 
 from scipy.integrate import solve_ivp
 from scipy.interpolate import interp1d
